@@ -19,6 +19,7 @@ rockchip-vaapi for additional browser support
 homeassistant
 
 #### additional software required
+
 ```bash
 
 sudo apt update
@@ -135,6 +136,7 @@ docker logs frigate
 
 ```
 ⚠️ Install important chrome extensions: ublock origin lite  and tab-less
+
 DRM ✅ - https://www.youtube.com/watch?v=lL_Q0VtrTxU&pp=sAQB
 
 issue - seeking take a long time
